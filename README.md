@@ -8,14 +8,14 @@ This is a memcache client library for the Go programming language
 Install with:
 
 ```shell
-$ go get github.com/bradfitz/gomemcache/memcache
+$ go get github.com/arxignis/gomemcache/memcache
 ```
 
 Then use it like:
 
 ```go
 import (
-    "github.com/bradfitz/gomemcache/memcache"
+    "github.com/arxignis/gomemcache/memcache"
 )
 
 func main() {
@@ -44,10 +44,10 @@ When `DisableCAS` is enabled:
 
 ## Full docs, see:
 
-See https://pkg.go.dev/github.com/bradfitz/gomemcache/memcache
+See https://pkg.go.dev/github.com/arxignis/gomemcache/memcache
 
 Or run:
 
 ```shell
-$ godoc github.com/bradfitz/gomemcache/memcache
+$ godoc github.com/arxignis/gomemcache/memcache
 ```
